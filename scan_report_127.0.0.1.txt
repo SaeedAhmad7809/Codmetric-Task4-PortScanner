@@ -1,0 +1,5 @@
+Codmetric GUI Assessment Telemetry Log File
+Target: 127.0.0.1
+OS Architecture: Microsoft Windows System (TTL: 128)
+============================================================
+[+] PORT 445   [TCP-CONNECT] -> OPEN | Service: SMB (File Sharing) | Banner: No explicit response banner captured.

@@ -1,0 +1,6 @@
+Codmetric GUI Enterprise Assessment Telemetry Log
+Target Node: 127.0.0.1
+Architecture Structure: Windows Stack Detected (TTL:128)
+============================================================
+[+] PORT 135   [TCP-CONNECT] -> LIVE | Service: Asset Service | Banner: Banner acquisition timeout.
+[+] PORT 445   [TCP-CONNECT] -> LIVE | Service: SMB        | Banner: Banner acquisition timeout.
